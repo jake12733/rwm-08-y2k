@@ -311,7 +311,7 @@ model-viewer{position:absolute;inset:0 0 12% 0;width:100%;height:88%;z-index:1;-
 .contact h2{font-family:var(--mono);font-size:clamp(42px,6vw,92px);line-height:.95;display:flex;flex-direction:column}
 .info{list-style:none;margin-top:30px;display:grid;gap:12px}
 .info li{display:grid;grid-template-columns:80px 1fr;gap:10px;font-size:18px}
-.info li b{font-family:var(--syne);font-weight:800;font-size:15px;color:var(--blue);padding-top:3px}
+.info li b{font-family:var(--syne);font-weight:800;font-size:15px;color:var(--blue);padding-top:3px;white-space:nowrap}
 .info a{text-decoration-color:var(--pink);text-underline-offset:4px}
 form{display:grid;gap:14px}
 label{display:grid;gap:6px;font-size:16px;color:var(--ink-2)}
@@ -358,7 +358,7 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;back
   .idcard dl{font-size:13.5px}
   .idcard .mid .orb{width:54px;height:54px}
   .facts{gap:20px}
-  .info li{grid-template-columns:64px 1fr;font-size:16.5px}
+  .info li{grid-template-columns:72px 1fr;font-size:16.5px}.info li b{font-size:14px}.hero h1{font-size:18vw}
   .pill{font-size:17px}
 }
 @media (prefers-reduced-motion:reduce){
@@ -649,7 +649,7 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;back
       </ul>
     </div>
     <div class="win">
-      <div class="win-bar"><i></i><i></i><i></i><span>새 메일 · kimmc@risewithmore.com</span></div>
+      <div class="win-bar"><i></i><i></i><i></i><span>새 메일</span></div>
       <div class="win-body">
         <form id="mailForm">
           <label>문의 종류<select name="kind"><option>펫스타웨이 제휴 · 협업</option><option>투자</option><option>기타</option></select></label>
